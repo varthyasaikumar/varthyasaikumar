@@ -61,27 +61,6 @@ Hi! I'm **Varthya Saikumar**, a Computer Science student interested in software 
 </div>
 
 ---
-
-## 🚀 Featured Projects
-
-### 🍽️ FoodInsightAI
-
-**AI-Powered Personalized Food & Recipe Assistant**
-
-An AI-powered application designed to provide food information, personalized recipe discovery, and nutrition-related assistance.
-
-**Key Features**
-- 🥗 Food and nutrition information.
-- 🍳 Intelligent recipe discovery.
-- 🤖 AI-powered food assistance.
-- 🔍 Food search and cuisine filtering.
-- 📸 Camera-based food identification.
-- 🎯 Personalized food recommendations.
-
-**Technologies:** Python · React · FastAPI · SQLite · Docker · LLM Integration
----
-
-
 ## 📚 Currently Learning
 
 - [x] Python Fundamentals
@@ -100,20 +79,19 @@ An AI-powered application designed to provide food information, personalized rec
 
 <div align="center">
 
-<a href="https://leetcode.com/abhinaireddy/">
-<img src="https://leetcard.jacoblin.cool/abhinaireddy?theme=dark&font=Fira%20Code&ext=heatmap" width="75%" alt="LeetCode Statistics"/>
+<a href="https://leetcode.com/varthyasaikumar/">
+<img src="https://leetcard.jacoblin.cool/varthyasaikumar?theme=dark&font=Fira%20Code&ext=heatmap" width="75%" alt="LeetCode Statistics"/>
 </a>
 
 <br/>
 
-<a href="https://leetcode.com/abhinaireddy/">
+<a href="https://leetcode.com/varthyasaikumar/">
 <img src="https://img.shields.io/badge/Visit_My_LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
 </a>
 
 </div>
 
 ---
-
 ## 📊 GitHub Analytics
 
 <div align="center">
